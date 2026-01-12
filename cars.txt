@@ -1,2 +1,28 @@
 ---------auto usate messe in vendita da un concessionario 🚙 🚗 🚀----------
-id
+id UNSIGNED INT PRIMARY KEY -UNIQUE-NOT NULL
+marca-VARCHAR(255)-NOT NULL
+modello-VARCHAR(255)-NOT NULL
+allestimento -VARCHAR-NULL
+anno_immatricolazione - YEAR - NOT NULL
+chilometraggio_km - UNSIGNED INT - NOT NULL
+alimentazione - VARCHAR(50) - NOT NULL
+colore - VARCHAR(255) - NULL
+cambio - VARCHAR(50) - NOT NULL
+trazione - VARCHAR(50) - NULL
+cilindrata_cc - UNSIGNED SMALLINT - NULL
+potenza_cv - UNSIGNED SMALLINT - NULL
+numero_posti - UNSIGNED TINYINT - NULL
+prezzo_eur - DECIMAL(9,2) - NOT NULL
+sconto_perc - DECIMAL(5,2) - NULL
+iva_deducibile - TINYINT - NOT NULL - DEFAULT(0)
+incentivi - TINYINT -NULL -DEFAULT(0)
+disponibile - TINYINT - NULL - DEFAULT(0)
+in_salone - TINYINT - NULL - DEFAULT(0)
+stato_veicolo - VARCHAR(50) - NOT NULL
+incidentata - TINYINT - NULL
+numero_proprietari - UNSIGNED TINYINT - NULL
+garanzia_mesi - UNSIGNED TINYINT - NULL
+tagliandi_certificati - TINYINT - NULL
+note - TEXT - NULL
+immagine_ - VARCHAR(255) - NULL
+created_at - TIMESTAMP - NOT NULL
